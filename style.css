@@ -1,0 +1,59 @@
+@import url('https://googleapis.com');
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    font-family: "Oswald", sans-serif;
+}
+
+.bagian_brand{
+    text-align: center;
+}
+
+/* Daftar Motor */
+.bagian_display_motor{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.motor{
+    width: 300px;
+    background-color: rgb(red green blue / alpha);
+    border-radius: 20px;
+    margin: 5px 5px;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0 rgba(red, green, blue, alpha);
+}
+
+.wadah_data_motor{
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.text_nama_motor{
+    font-size: 24px;
+}
+
+.text_harga_motor{
+    font-size: 18px;
+    color: red;
+}
+
+.tombol_beli{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    background-color: #172965;
+    padding: 10px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+}
